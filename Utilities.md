@@ -1,7 +1,7 @@
 # General fixes and utilities for windows
 Includes sfc , dism , chkdsk , a debloater , internet related fixes , boot to bios , win 10 desktop right click menu on win 11 disk management and hevc image extension download
 Double click to launch, accept admin prompt and then select the option via number keys that you want to select.
-Can be downloaded [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/tag/v12).
+Can be downloaded [here](https://rebrand.ly/27uqaoi).
 
 # Windows Download links
 
